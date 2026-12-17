@@ -1,0 +1,93 @@
+{
+ "orders": [
+  {
+   "id": "PO-101",
+   "supplier": "Alpha Parts",
+   "category": "hardware",
+   "value": 4200,
+   "leadDays": 9,
+   "approvals": 2,
+   "quotes": 3,
+   "urgent": false,
+   "status": "delivered"
+  },
+  {
+   "id": "PO-102",
+   "supplier": "Alpha Parts",
+   "category": "hardware",
+   "value": 6800,
+   "leadDays": 18,
+   "approvals": 5,
+   "quotes": 1,
+   "urgent": true,
+   "status": "pending"
+  },
+  {
+   "id": "PO-103",
+   "supplier": "Beta Office",
+   "category": "office",
+   "value": 900,
+   "leadDays": 4,
+   "approvals": 1,
+   "quotes": 2,
+   "urgent": false,
+   "status": "delivered"
+  },
+  {
+   "id": "PO-104",
+   "supplier": "Alpha Parts",
+   "category": "services",
+   "value": 12500,
+   "leadDays": 26,
+   "approvals": 6,
+   "quotes": 1,
+   "urgent": true,
+   "status": "pending"
+  },
+  {
+   "id": "PO-105",
+   "supplier": "Gamma Cloud",
+   "category": "software",
+   "value": 3100,
+   "leadDays": 7,
+   "approvals": 3,
+   "quotes": 4,
+   "urgent": false,
+   "status": "delivered"
+  },
+  {
+   "id": "PO-106",
+   "supplier": "Beta Office",
+   "category": "office",
+   "value": 1500,
+   "leadDays": 12,
+   "approvals": 4,
+   "quotes": 1,
+   "urgent": false,
+   "status": "pending"
+  },
+  {
+   "id": "PO-107",
+   "supplier": "Delta Logistics",
+   "category": "logistics",
+   "value": 5400,
+   "leadDays": 15,
+   "approvals": 3,
+   "quotes": 2,
+   "urgent": true,
+   "status": "pending"
+  },
+  {
+   "id": "PO-108",
+   "supplier": "Gamma Cloud",
+   "category": "software",
+   "value": 2200,
+   "leadDays": 6,
+   "approvals": 2,
+   "quotes": 3,
+   "urgent": false,
+   "status": "delivered"
+  }
+ ],
+ "targetLeadDays": 10
+}
